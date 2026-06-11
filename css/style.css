@@ -1,0 +1,39 @@
+/* تنسيقات عامة للموقع */
+:root {
+    --primary-green: #2e7d32;
+    --light-green: #e8f5e9;
+    --accent-orange: #ff9800;
+    --dark-slate: #263238;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--dark-slate);
+    background-color: #fcfdfc;
+}
+
+/* تعديل هيرو سكشن */
+.hero-section {
+    background: linear-gradient(135deg, #f4f9f4 0%, #e8f5e9 100%);
+    border-bottom: 1px solid #e0ebd3;
+}
+
+.hero-section h1 {
+    color: var(--primary-green);
+}
+
+/* كروت الفورم لصفحة الـ Auth */
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 0.25px rgba(46, 125, 50, 0.25);
+}
+
+.btn-success {
+    background-color: var(--primary-green);
+    border-color: var(--primary-green);
+}
+
+.btn-success:hover {
+    background-color: #1b5e20;
+    border-color: #1b5e20;
+}

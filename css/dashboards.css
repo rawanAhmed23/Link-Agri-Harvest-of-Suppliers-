@@ -1,0 +1,32 @@
+/* تنسيقات الـ Dashboards */
+.card {
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05) !important;
+}
+
+/* ضبط حاويات الـ Charts لتكون Responsive */
+canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* تعديل بسيط لـ Frappe Gantt في حالة الـ RTL */
+.gantt-container {
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.gantt .bar-progress {
+    fill: #2e7d32 !important; /* اللون الأخضر للتقدم */
+}
+
+.gantt .bar {
+    fill: #a5d6a7 !important; /* لون خلفية البار */
+}
